@@ -243,10 +243,9 @@ class FrontPage:
                         fill=(52, 52, 58))
             c.rectangle([x + rx, floor - rh, x + rx + rw, floor - rh + 4],
                         fill=(40, 40, 46))
-        for wx, wy in ((18, floor - 70), (48, floor - 52), (168, floor - 62),
-                       (224, floor - 88), (300, floor - 74)):
-            c.rectangle([x + wx, wy, x + wx + 8, wy + 10],
-                        fill=(240, 200, 90))
+            # one lit window per rooftop, inside the silhouette
+            c.rectangle([x + rx + 12, floor - rh + 12,
+                         x + rx + 20, floor - rh + 22], fill=(240, 200, 90))
         c.rectangle([x, floor - 2, x + w, floor], fill=(52, 52, 58))
 
     def lead(self):
